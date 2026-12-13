@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./logo.svg" width="72" height="72" alt="Veilgate">
+  <img src="./logo-animated.svg" width="96" height="96" alt="Veilgate">
 </p>
 
 <h1 align="center">Veilgate</h1>
@@ -21,6 +21,10 @@
   <br>
   <a href="https://github.com/orgs/veilgate-io/followers"><img src="https://img.shields.io/github/followers/veilgate-io?style=flat&label=followers" alt="Followers"></a>
   <img src="https://komarev.com/ghpvc/?username=veilgate-io&label=views&style=flat" alt="Profile views">
+</p>
+
+<p align="center">
+  <img src="./banner.svg" width="840" alt="A request leaves the browser as plaintext, crosses the wire as encrypted records, and reaches your handlers as plaintext again.">
 </p>
 
 ---

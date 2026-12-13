@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/veilgate-io/veilgate-js/stargazers"><img src="https://img.shields.io/github/stars/veilgate-io/veilgate-js?style=flat&logo=github&label=veilgate-js" alt="veilgate-js stars"></a>
-  <a href="https://github.com/veilgate-io/veilgate-go/stargazers"><img src="https://img.shields.io/github/stars/veilgate-io/veilgate-go?style=flat&logo=github&label=veilgate-go" alt="veilgate-go stars"></a>
-  <a href="https://github.com/veilgate-io/veilgate-java/stargazers"><img src="https://img.shields.io/github/stars/veilgate-io/veilgate-java?style=flat&logo=github&label=veilgate-java" alt="veilgate-java stars"></a>
+  <a href="https://github.com/veilgate-io/veilgate-js"><img src="https://img.shields.io/github/stars/veilgate-io/veilgate-js?style=flat&logo=github&label=veilgate-js" alt="veilgate-js stars"></a>
+  <a href="https://github.com/veilgate-io/veilgate-go"><img src="https://img.shields.io/github/stars/veilgate-io/veilgate-go?style=flat&logo=github&label=veilgate-go" alt="veilgate-go stars"></a>
+  <a href="https://github.com/veilgate-io/veilgate-java"><img src="https://img.shields.io/github/stars/veilgate-io/veilgate-java?style=flat&logo=github&label=veilgate-java" alt="veilgate-java stars"></a>
   <br>
   <a href="https://github.com/orgs/veilgate-io/followers"><img src="https://img.shields.io/github/followers/veilgate-io?style=flat&label=followers" alt="Followers"></a>
   <img src="https://komarev.com/ghpvc/?username=veilgate-io&label=views&style=flat" alt="Profile views">

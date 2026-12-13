@@ -32,6 +32,7 @@ routes or controllers, and seals the response on the way back.
 | [veilgate-java](https://github.com/veilgate-io/veilgate-java) | Spring Cloud Gateway and WebFlux filter; Spring MVC and Servlet filter (Tomcat, Jetty, Undertow) | `io.github.veilgate-io:veilgate-servlet` |
 | [veilgate-go](https://github.com/veilgate-io/veilgate-go) | Go library and a standalone proxy to put behind nginx, Apache, Caddy or HAProxy | `ghcr.io/veilgate-io/veilgate-proxy` |
 | [spec](https://github.com/veilgate-io/spec) | Wire protocol, test vectors, and interop tests that run the real client against every server | |
+| [examples](https://github.com/veilgate-io/examples) | A runnable quickstart: Spring Boot server and a browser page that shows the bytes on the wire | |
 | [veilgate-io.github.io](https://github.com/veilgate-io/veilgate-io.github.io) | Website and documentation, in 11 languages | |
 
 ## In two files
